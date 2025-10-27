@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gimnasio>
+  <metadata>
+    <fecha>2025-10-27</fecha>
+    <totalReservas>1</totalReservas>
+  </metadata>
+  <reservas>
+    <reserva id="1">
+      <socio>
+        <nombre>Juan</nombre>
+        <apellidos>García</apellidos>
+      </socio>
+      <clase>
+        <nombre>Yoga</nombre>
+        <instructor>Carlos</instructor>
+      </clase>
+      <estado>Confirmada</estado>
+    </reserva>
+  </reservas>
+</gimnasio>

@@ -1,0 +1,16 @@
+{
+  "gimnasio": {
+    "metadata": {
+      "fecha": "2025-10-27",
+      "totalReservas": 1
+    },
+    "reservas": [
+      {
+        "id": 1,
+        "socio": "Juan García",
+        "clase": "Yoga",
+        "estado": "Confirmada"
+      }
+    ]
+  }
+}
